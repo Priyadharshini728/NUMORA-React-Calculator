@@ -571,7 +571,7 @@ button:focus-visible {
 
 ## OUTPUT
 
-![alt text](image.png)
+![NUMORA Calculator Output](screenshot/num.jpeg)
 
 
 ## RESULT
